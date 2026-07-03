@@ -4,7 +4,11 @@
   "description": "EasyEDA Pro API Skill — WebSocket bridge & API reference",
   "type": "module",
   "scripts": {
-    "server": "node scripts/bridge-server.mjs"
+    "start": "bash scripts/start-bridge.sh",
+    "server": "node scripts/bridge-server.mjs",
+    "bridge:stop": "bash scripts/start-bridge.sh stop",
+    "bridge:status": "bash scripts/start-bridge.sh status",
+    "bridge:restart": "bash scripts/start-bridge.sh restart"
   },
   "dependencies": {
     "ws": "^8.18.0"
